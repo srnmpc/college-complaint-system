@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complaint Status</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🎓 கல்லூரி புகார் மேலாண்மை அமைப்பு</h1>
+    <p>மாணவர்களின் புகார்களின் நிலையை அறியுங்கள்</p>
+</header>
+
+<nav>
+    <a href="index.html#home">முகப்பு</a>
+    <a href="index.html#complaint">புகார் பதிவு</a>
+    <a href="track.html">புகார் நிலை</a>
+    <a href="admin.html">நிர்வாகம்</a>
+
+    <select id="language" onchange="changeLanguage()">
+        <option value="ta">தமிழ்</option>
+        <option value="en">English</option>
+    </select>
+</nav>
+
+<main>
+
+    <section class="section">
+        <h2>🔍 புகார் நிலையை அறிய</h2>
+
+        <input type="text" id="searchId"
+            placeholder="உங்கள் Complaint ID-ஐ உள்ளிடவும்">
+
+        <button type="button" onclick="trackComplaint()">
+            தேடு
+        </button>
+
+        <div id="trackResult"></div>
+    </section>
+
+</main>
+
+<footer>
+    <p>College Complaint Management System</p>
+    <p>College Mini Project</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

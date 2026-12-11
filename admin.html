@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>College Complaint Management System</h1>
+    <p>Administration Dashboard</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="index.html#complaint">Complaint Registration</a>
+    <a href="index.html#track">Complaint Status</a>
+    <a href="admin.html">Administration</a>
+</nav>
+
+<main>
+
+<section class="section">
+
+    <h2>⚙️ Admin Dashboard</h2>
+
+    <div class="stats">
+
+        <div class="stat-card">
+            <h3 id="totalCount">0</h3>
+            <p>Total Complaints</p>
+        </div>
+
+        <div class="stat-card">
+            <h3 id="pendingCount">0</h3>
+            <p>Pending</p>
+        </div>
+
+        <div class="stat-card">
+            <h3 id="progressCount">0</h3>
+            <p>In Progress</p>
+        </div>
+
+        <div class="stat-card">
+            <h3 id="resolvedCount">0</h3>
+            <p>Solved</p>
+        </div>
+
+    </div>
+
+    <h3>All Complaints</h3>
+
+    <div id="complaintList"></div>
+
+    <hr>
+    
+    <hr>
+
+    <hr>
+
+<h3>🔍 Search Complaint</h3>
+
+<input type="text" id="adminSearchId"
+placeholder="Enter Complaint ID">
+
+<button type="button" onclick="searchAdminComplaint()">
+Search
+</button>
+
+<h3>🔍 Searched Complaint Details</h3>
+
+<div id="searchedComplaint"></div>
+
+</section>
+
+
+</main>
+
+<footer>
+    <p>College Complaint Management System</p>
+    <p>College Mini Project</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

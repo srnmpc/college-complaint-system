@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Complaint Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1 id="mainTitle">🎓 கல்லூரி புகார் மேலாண்மை அமைப்பு</h1>
+
+<p id="mainSubTitle">
+    மாணவர்களின் புகார்களை எளிதாக பதிவு செய்யுங்கள்
+</p>
+</header>
+
+<nav>
+    <a href="#home" id="navHome">முகப்பு</a>
+    <a href="#complaint" id="navComplaint">புகார் பதிவு</a>
+    <a href="track.html" id="navTrack">புகார் நிலை</a>
+    <a href="admin.html" id="navAdmin">நிர்வாகம்</a>
+
+    <select id="language" onchange="changeLanguage()">
+        <option value="ta">தமிழ்</option>
+        <option value="en">English</option>
+    </select>
+</nav>
+<main>
+
+    <section id="home" class="welcome">
+        
+    <h2 id="welcomeTitle">வரவேற்கிறோம்!</h2>
+
+<h3 id="collegeName">
+ஸ்ரீ எஸ். ராமசாமி நாயுடு நினைவு பாலிடெக்னிக் கல்லூரி - சாத்தூர்
+</h3>
+
+<p id="welcomeText">
+கல்லூரியில் ஏற்படும் பிரச்சினைகளை இந்த இணையதளத்தின் மூலம் புகாராக பதிவு செய்யலாம்.
+</p>
+
+</section>
+
+<section id="complaint" class="section">
+    <h2>📝 Submit Complaint / புகார் பதிவு செய்ய</h2>
+
+    <form id="complaintForm">
+
+            <label>மாணவர் பெயர்</label>
+            <input type="text" id="studentName"
+                placeholder="உங்கள் பெயர்" required>
+
+            <label>பதிவு எண்</label>
+            <input type="text" id="registerNumber"
+                placeholder="பதிவு எண்" required>
+
+            <label>துறை</label>
+            <select id="department" required>
+                <option value="">துறையை தேர்வு செய்யவும்</option>
+                <option>COMP </option>
+                <option>EEE </option>
+                <option>ECE</option>
+                <option>MECH</option>
+                <option>CIVIL</option>
+                <option>DMLT</option>
+                <option>X-RAY</option>
+            </select>
+            <label id="yearLabel">படிக்கும் ஆண்டு</label>
+
+            <select id="studyYear" required>
+                <option value="">ஆண்டை தேர்வு செய்யவும்</option>
+                <option value="1st Year">முதலாம் ஆண்டு</option>
+                <option value="2nd Year">இரண்டாம் ஆண்டு</option>
+                <option value="3rd Year">மூன்றாம் ஆண்டு</option>
+            </select>
+
+            <label>புகார் வகை</label>
+            <select id="category" required>
+                <option value="">வகையை தேர்வு செய்யவும்</option>
+                <option>வகுப்பறை பிரச்சினை</option>
+                <option>கணினி ஆய்வக பிரச்சினை</option>
+                <option>குடிநீர் பிரச்சினை</option>
+                <option>கழிப்பறை பிரச்சினை</option>
+                <option>பேருந்து வசதி</option>
+                <option>நூலக பிரச்சினை</option>
+                <option>மற்றவை</option>
+            </select>
+
+            <label>புகாரின் தலைப்பு</label>
+            <input type="text" id="title"
+                placeholder="புகார் தலைப்பு" required>
+
+            <label>புகார் விவரம்</label>
+            <textarea id="description"
+                placeholder="உங்கள் பிரச்சினையை விளக்கவும்"
+                required></textarea>
+
+            <button type="submit">புகார் பதிவு செய்</button>
+            <div id="successMessage"></div>
+
+        </form>
+
+        <div id="successMessage"></div>
+    </section>
+
+</main>
+
+<footer>
+    <p>College Complaint Management System</p>
+    <p>College Mini Project</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
